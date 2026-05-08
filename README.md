@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Anusha 👋
 
-<!--
-**techwithanusha/techwithanusha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## IT Support Engineer | Learning Automation & Cloud Technologies
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!  
+I am an IT Support Engineer with experience in system configuration, troubleshooting, user support, networking, and IT operations. I am currently improving my skills in Python, GitHub, automation, cloud technologies, and system administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Skills & Technologies
+
+### IT Support
+- Windows Troubleshooting
+- Laptop/Desktop Configuration
+- Printer Installation & Support
+- Outlook & Office 365 Support
+- Wi-Fi & Network Troubleshooting
+- Remote Support
+
+### Tools
+- Acronis
+- Microsoft Office 365
+- Git & GitHub
+- AnyDesk / Remote Tools
+
+### Learning
+- Python
+- PowerShell
+- AWS Cloud
+- Linux Basics
+- Automation Scripting
+
+---
+
+## 📚 Currently Learning
+- Python for IT Automation
+- GitHub Project Management
+- Cloud Fundamentals
+- DevOps Basics
+- Linux Administration
+
+---
+
+## 🎯 Career Goal
+To grow from IT Support into Cloud, Automation, and DevOps roles by building practical projects and improving technical skills.
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/techwithanusha
+- Email: anugowda.dev@gmail.com
+
+---
+
+## ⚡ Fun Fact
+I enjoy solving technical issues, learning new technologies, and improving IT processes through automation.
